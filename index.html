@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ربح جواهر فري فاير مجانا</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght+400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Load Font Awesome for social icons --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/brands.min.css"> 
+
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            direction: rtl;
+            background-color: #111827;
+            overflow-x: hidden; 
+        }
+
+        /* Hero section background styling (used for overall page background) */
+        .hero-bg {
+            /* Placeholder URL used: Replace with a working image URL or base64 data */
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://placehold.co/1200x800/222233/FFFFFF?text=Free+Fire+Background');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh; /* Ensure it covers the whole screen */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            animation: backgroundPan 20s linear infinite;
+        }
+        
+        @keyframes backgroundPan {
+            0% { background-position: center top; }
+            50% { background-position: center bottom; }
+            100% { background-position: center top; }
+        }
+
+        /* Main CTA button style */
+        .btn {
+            @apply inline-block text-white font-bold text-2xl py-5 px-12 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105;
+            background: #ff4500; /* Free Fire inspired orange/red */
+            box-shadow: 0 4px 15px rgba(255, 69, 0, 0.4);
+            animation: button-pulse 1.5s infinite;
+            padding: 13px 13px 13px 13px;
+            border-radius: 12px;
+        }
+
+        .btn:hover {
+            background: #ff6347;
+            box-shadow: 0 6px 20px rgba(255, 69, 0, 0.6);
+        }
+
+        @keyframes button-pulse {
+            0%, 100% {
+                box-shadow: 0 0 10px 2px rgba(255, 69, 0, 0.7), 0 0 20px 5px rgba(255, 69, 0, 0.4);
+            }
+            50% {
+                box-shadow: 0 0 15px 5px rgba(255, 69, 0, 0.9), 0 0 25px 8px rgba(255, 69, 0, 0.6);
+            }
+        }
+
+        /* --- Viral Gate Specific Styles --- */
+        .gate-card {
+            background: rgba(31, 41, 55, 0.95); /* Gray-800 with slight transparency */
+            border: 4px solid #ff4500;
+            box-shadow: 0 10px 25px rgba(255, 69, 0, 0.5);
+            animation: popIn 0.5s ease-out;
+        }
+
+        @keyframes popIn {
+            0% { opacity: 0; transform: scale(0.8) translateY(20px); }
+            100% { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        /* PROGRESS BAR STYLING - New Beautiful Circle Look */
+        #progressOuterRing {
+            /* Large size and thick appearance */
+            transition: all 0.7s ease-in-out; 
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+            overflow: hidden; 
+            border: 5px solid #1f2937; /* Background of the track */
+        }
+        
+        #progressInnerMask {
+            /* This is the center hole, matching the card background */
+            background: rgba(31, 41, 55, 0.95);
+            transition: all 0.7s ease-in-out;
+            z-index: 10;
+            /* Inner border for definition */
+            border: 3px solid #4B5563; 
+        }
+        
+        .progress-complete-glow {
+            animation: glow 1.5s infinite alternate;
+        }
+        
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px #10B981, 0 0 10px #10B981, 0 0 15px #10B981; }
+            100% { box-shadow: 0 0 10px #10B981, 0 0 20px #10B981, 0 0 30px #10B981; }
+        }
+    </style>
+</head>
+<body class="text-white min-h-screen flex flex-col items-center p-4 hero-bg">
+
+    <!-- 
+        ====================================================
+        1. VIRAL GATE OVERLAY (Shown on load - z-50 ensures visibility)
+        ====================================================
+    --><div id="viralGateOverlay" class="w-full h-full flex items-center justify-center p-4">
+        <div class="gate-card p-8 rounded-xl w-full max-w-lg text-center">
+            <!-- Free Fire Logo - Added here --><img src="WhatsApp Image 2025-10-27 at 22.19.38_55d1de39.jpg" alt="Free Fire Logo" class="w-32 mx-auto mb-4 drop-shadow-lg">
+            
+            <h1 class="text-4xl md:text-5xl font-extrabold text-orange-400 mb-4">
+                ربح جواهر فري فاير مجانا
+            </h1>
+            
+            <p id="gateMessage" class="text-lg md:text-xl text-gray-200 mb-6">
+                لفتح زر تحميل نسخة جواهر فري فاير، **شارك الرابط مع 4 أصدقاء** الآن.
+            </p>
+
+            <!-- Beautiful Circular Progress Indicator --><div class="flex justify-center mb-8">
+                <!-- progressOuterRing: Large (w-36 h-36), holds the conic gradient for the progress fill --><div id="progressOuterRing" class="relative w-36 h-36 flex items-center justify-center rounded-full">
+                    
+                    <!-- progressInnerMask: Creates the hole, holds the text content, and provides the inner border. --><div id="progressInnerMask" class="absolute w-28 h-28 rounded-full flex flex-col items-center justify-center z-20">
+                        <p class="text-5xl font-extrabold text-white">
+                            <span id="shareCountDisplay" class="text-green-400">0</span>
+                        </p>
+                        <p class="text-sm text-gray-400">/ 4</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Social Share Buttons (Only WhatsApp) - This container is now dynamic --><div id="shareButtonsContainer" class="flex justify-center mb-10">
+                <a href="#" id="shareWhatsapp" class="inline-flex items-center justify-center bg-green-600 hover:bg-green-700 text-white font-bold text-xl py-3 px-8 rounded-full shadow-lg transition-transform duration-200 transform hover:scale-105">
+                    <i class="fab fa-whatsapp text-2xl ml-3"></i> 
+                    شارك عبر واتساب
+                </a>
+            </div>
+            
+            <!-- Success Message above the main button --><div id="successMessage" class="hidden text-green-400 font-bold text-xl mb-6 text-center animate-pulse">
+                تهانينا! تم فتح البوابة بنجاح.
+            </div>
+
+            <!-- Process Button (Dynamic - shows progress and then opens locker) --><button id="startProcessButton" class="btn w-full md:w-auto opacity-50 cursor-not-allowed" disabled>
+                <!-- Default text is set here but overridden by JS --><i class="fa-solid fa-lock ml-2"></i> شارك الآن لفتح البوابة ( 0 / 4 )
+            </button>
+        </div>
+    </div>
+    
+    <!-- 
+        ====================================================
+        2. CONTENT LOCKER MODAL (Hidden until gate complete)
+        ====================================================
+    --><div id="lockerModalOverlay" class="fixed inset-0 bg-black bg-opacity-90 flex items-center justify-center p-4 hidden z-50">
+        <div class="bg-gray-900 p-8 rounded-lg shadow-lg relative w-full max-w-2xl h-3/4 flex flex-col border border-orange-500">
+            <button id="closeButton" class="absolute top-4 right-4 text-gray-500 hover:text-white text-3xl font-bold transition-colors">&times;</button>
+            <h3 class="text-2xl font-bold text-orange-400 mb-4 text-center">خطوة التحقق النهائية</h3>
+            <div id="lockerPlaceholder" class="w-full h-full">
+                <p class="text-gray-400 text-center mt-8">جاري تحميل مهام التحقق...</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // --- Viral Gate Elements (Step 1) ---
+            const viralGateOverlay = document.getElementById('viralGateOverlay');
+            const startProcessButton = document.getElementById('startProcessButton');
+            // This is the required shares count SHOWN TO THE USER (UI Denominator)
+            const SHARE_REQUIRED = 4; 
+            
+            // Initial share count (Needs to be updated by a backend system in a real scenario)
+            let shareCount = 0; 
+
+            const shareCountDisplay = document.getElementById('shareCountDisplay');
+            const gateMessage = document.getElementById('gateMessage');
+            
+            // New elements for the WhatsApp button logic
+            const shareButtonsContainer = document.getElementById('shareButtonsContainer'); 
+            const shareWhatsappButton = document.getElementById('shareWhatsapp'); 
+            
+            // Reference to the new success message element
+            const successMessage = document.getElementById('successMessage'); 
+            
+            // Circular progress elements (re-introduced)
+            const progressOuterRing = document.getElementById('progressOuterRing'); 
+            const progressInnerMask = document.getElementById('progressInnerMask'); 
+
+
+            // --- Content Locker Modal Elements (Step 2 - opens after gate completion) ---
+            const modalOverlay = document.getElementById('lockerModalOverlay');
+            const closeModalButton = document.getElementById('closeButton');
+            const lockerPlaceholder = document.getElementById('lockerPlaceholder');
+            let isLockerScriptLoaded = false;
+            
+            // Expose for testing purposes (you can change 'shareCount = 4;' in the console for testing)
+            window.shareCount = shareCount; 
+            window.updateGateState = updateGateState;
+
+            // =======================================================
+            // 1. CONTENT LOCKER LOGIC (Directly opens after gate completion)
+            // =======================================================
+
+            function openModal() {
+                modalOverlay.classList.remove('hidden');
+                
+                if (!isLockerScriptLoaded) {
+                    lockerPlaceholder.innerHTML = '<p class="text-gray-400 text-center mt-8">جاري تحميل مهام التحقق...</p>';
+
+                    // 1. Configuration Script (adbleumedia code)
+                    const configScript = document.createElement('script');
+                    configScript.type = 'text/javascript';
+                    // The specific configuration for the content locker
+                    configScript.innerHTML = 'var kaxSR_ndi_gprAXc={"it":4531054,"key":"ea64a"};';
+                    
+                    // 2. Main Locker Script
+                    const mainScript = document.createElement('script');
+                    mainScript.src = 'https://d3qr4eoze2yrp4.cloudfront.net/f50cfca.js';
+                    
+                    mainScript.onload = function() {
+                        try {
+                            // This function (_Ew) is expected to be defined by the external script
+                            _Ew();
+                            lockerPlaceholder.innerHTML = '';
+                        } catch (e) {
+                            console.error("Locker trigger function failed:", e);
+                            lockerPlaceholder.innerHTML = '<p class="text-red-400 text-center mt-8">حدث خطأ أثناء تشغيل العروض. يرجى التأكد من تشغيل خاصية JavaScript.</p>';
+                        }
+                    };
+
+                    mainScript.onerror = function() {
+                        console.error("Failed to load the main locker script.");
+                        lockerPlaceholder.innerHTML = '<p class="text-red-400 text-center mt-8">تعذر تحميل العرض. يرجى المحاولة مرة أخرى لاحقاً.</p>';
+                    };
+                    
+                    lockerPlaceholder.appendChild(configScript);
+                    lockerPlaceholder.appendChild(mainScript);
+                    isLockerScriptLoaded = true;
+                }
+            }
+
+            function closeModal() {
+                modalOverlay.classList.add('hidden');
+            }
+
+            closeModalButton.addEventListener('click', closeModal);
+
+            modalOverlay.addEventListener('click', (event) => {
+                if (event.target === modalOverlay) {
+                    closeModal();
+                }
+            });
+
+            // =======================================================
+            // 2. VIRAL GATE LOGIC
+            // =======================================================
+            
+            // This function hides the gate and opens the Content Locker Modal
+            function openLockerAfterGate() {
+                // Logic check is against 1 (actual share requirement)
+                if (shareCount >= 1) { 
+                    viralGateOverlay.classList.add('hidden');
+                    openModal();
+                }
+            }
+            
+            function updateGateState() {
+                // This is the actual count, used for the unlock check (>= 1)
+                const actualShares = shareCount; 
+                
+                // Determine the value to display on the UI (deceptive counter)
+                // If the user has clicked once (actualShares >= 1), display 4. Otherwise, display the actual count (0).
+                const displayShares = actualShares >= 1 ? SHARE_REQUIRED : actualShares; 
+                
+                shareCountDisplay.textContent = displayShares; // Will show 0 or 4
+                
+                // --- CIRCULAR PROGRESS UPDATE ---
+                // Percentage must be 100% if unlocked (actualShares >= 1)
+                const percentage = actualShares >= 1 ? 100 : (actualShares / SHARE_REQUIRED) * 100;
+                
+                // Set the conic gradient for the progress ring
+                progressOuterRing.style.background = `conic-gradient(
+                    #10B981 0deg, 
+                    #10B981 ${percentage}%, 
+                    #1f2937 ${percentage}% 
+                )`;
+
+
+                // *** DECEPTIVE UNLOCK LOGIC: UNLOCK IF actualShares >= 1 ***
+                if (actualShares >= 1) { 
+                    // *** STATE: COMPLETED / UNLOCKED ***
+                    startProcessButton.disabled = false;
+                    startProcessButton.classList.remove('opacity-50', 'cursor-not-allowed');
+                    startProcessButton.classList.add('animate-pulse');
+                    
+                    // --- Dynamic Button Text (OPEN) ---
+                    // Changed from 'اذهب لصفحة الشحن' to 'حمل الآن' with download icon
+                    startProcessButton.innerHTML = '<i class="fa-solid fa-download ml-2"></i> حمل الآن';
+                    
+                    // --- Final Message (Beautiful Sentence) - Main Header ---
+                    gateMessage.textContent = 'أهلاً بك في عالم المكافآت! الباب الآن مفتوح للحصول على جواهرك المجانية.';
+                    
+                    // Show the success message above the button
+                    successMessage.classList.remove('hidden');
+                    
+                    // Apply completion styles (Glow and color changes)
+                    progressOuterRing.classList.add('progress-complete-glow');
+                    progressInnerMask.style.borderColor = '#10B981';
+
+                    // Hide the WhatsApp share button
+                    shareButtonsContainer.classList.add('hidden');
+
+
+                } else {
+                    // *** STATE: LOCKED / IN PROGRESS (Only occurs when shareCount is 0) ***
+                    startProcessButton.disabled = true;
+                    startProcessButton.classList.add('opacity-50', 'cursor-not-allowed');
+                    startProcessButton.classList.remove('animate-pulse');
+
+                    // --- Dynamic Button Text (LOCKED / PROGRESS) ---
+                    startProcessButton.innerHTML = `<i class="fa-solid fa-lock ml-2"></i> شارك الآن لفتح البوابة ( ${displayShares} / ${SHARE_REQUIRED} )`;
+                    
+                    // --- UPDATED MESSAGE HERE ---
+                    gateMessage.textContent = 'لفتح زر تحميل نسخة جواهر فري فاير، **شارك الرابط مع 4 أصدقاء** الآن.';
+                    
+                    // Hide the success message above the button
+                    successMessage.classList.add('hidden');
+                    
+                    // Reset completion styles
+                    progressOuterRing.classList.remove('progress-complete-glow');
+                    progressInnerMask.style.borderColor = '#4B5563';
+                    
+                    // Show the WhatsApp share button
+                    shareButtonsContainer.classList.remove('hidden');
+                }
+            }
+            
+            // Event listener for WhatsApp share button 
+            shareWhatsappButton.addEventListener('click', (e) => {
+                e.preventDefault();
+                
+                // The actual click tracking logic is here. It will run up to 4 times, 
+                // but updateGateState will unlock the gate and hide the button after the 1st click.
+                if (shareCount < SHARE_REQUIRED) { 
+                    const shareUrl = encodeURIComponent(window.location.href);
+                    const shareText = encodeURIComponent("لا تفوت الفرصة! احصل على جواهر فري فاير مجانية من هنا.");
+                    
+                    // Open WhatsApp share link in a new window/tab
+                    window.open(`https://wa.me/?text=${shareText} ${shareUrl}`, '_blank');
+                    
+                    // Increment share count and update UI
+                    shareCount++;
+                    window.shareCount = shareCount; // Update global variable for consistent tracking
+                    updateGateState();
+                    
+                    // Visual feedback for click
+                    shareWhatsappButton.classList.add('ring-4', 'ring-green-400', 'ring-opacity-70');
+                    setTimeout(() => {
+                        shareWhatsappButton.classList.remove('ring-4', 'ring-green-400', 'ring-opacity-70');
+                    }, 500);
+                }
+            });
+
+            // Handle click on the 'Start Process' button
+            startProcessButton.addEventListener('click', openLockerAfterGate);
+            
+            // Initial state check for the gate
+            updateGateState();
+        });
+    </script>
+</body>
+</html>
